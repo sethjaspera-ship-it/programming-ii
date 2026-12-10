@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+    <link rel="stylesheet" href="seth.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <h2>🎓 Student Academic Dashboard</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#announcements">Announcements</a>
+        </nav>
+    </div>
+</header>
+
+<main id="dashboard">
+
+    <!-- STUDENT PROFILE -->
+    <section class="profile">
+     <div class="profile-img">SA</div>
+
+        <div>
+            <h2>Seth Jasper Abajar</h2>
+            <p>BS Information Technology</p>
+            <p>First Year - BSIT 1A</p>
+            <p>A.Y. 2026-2027</p>
+        </div>
+    </section>
+
+    <!-- SUMMARY CARDS -->
+    <section class="cards">
+
+        <div class="card blue">
+            <h2>📚9</h2>
+            <p>Enrolled Subjects</p>
+        </div>
+
+        <div class="card green">
+            <h2>📖23</h2>
+            <p>Academic Units</p>
+        </div>
+
+        <div class="card orange">
+            <h2> �2</h2>
+            <p>Pending Activities</p>
+        </div>
+
+        <div class="card purple">
+            <h2>◎ 1</h2>
+            <p>Completed Activities</p>
+        </div>
+
+    </section>
+
+    <!-- SUBJECTS AND SCHEDULE -->
+    <section class="content-grid">
+
+        <div class="panel" id="subjects">
+            <h3>📖 Enrolled Subjects</h3>
+
+            <ul class="subject-list">
+                <li>
+                    <span>Programming II</span>
+                    <span>3.0 units</span>
+                </li>
+
+                <li>
+                    <span>Discrete Mathematics</span>
+                    <span>3.0 units</span>
+                </li>
+
+                <li>
+                    <span>READING AND CRITICAL THINKING SKILLS</span>
+                    <span>3.0 units</span>
+                </li>
+
+                <li>
+                    <span>THE CONTEMPORARY</span>
+                    <span>3.0 units</span>
+                </li>
+
+                <li>
+                    <span>reading and philippine history </span>
+                    <span>3.0 units</span>
+                </li>
+                <li>
+                    <span>Human Computer </span>
+                    <span>3.0 units</span>
+                </li>
+                <li>
+                    <span>ROTC</span>
+                    <span>3.0 units</span>
+                </li>
+                <li>
+                    <span>pathfit</span>
+                    <span>2.0 units</span>
+                </li>
+                <li>
+                    <span>CHRISTIAN BELIEFS</span>
+                    <span>2.0 units</span>
+                </li>
+            </ul>
+
+            <a href="#subjects" class="button blue-btn">
+                View Subjects
+            </a>
+        </div>
+
+        <div class="panel" id="schedule">
+            <h3>📅 Class Schedule</h3>
+
+            <div class="schedule-item">
+                <strong>Monday</strong>
+                <small>5:30 PM - 7:00 PM</small>
+                <p>CHRISTIAN BELIEFS</p>
+                <small>9:00 AM - 10:30 AM</small>
+                <p>COMPUTER PROGRAMING</p>
+                <small>10:30 - 12:00</small>
+                <p>HUMAN COMPUTER INTERACTION</p>
+                <small>4:00 PM - 5:30 PM</small>
+                <p>DICRETE MATHEMATICS</p>
+            </div>
+
+            <div class="schedule-item">
+                <strong>Tuesday</strong>
+                <p>READINGS IN PHILIPPINE HISTORY</p>
+                <small>9:00 AM - 10:30 AM</small>
+                <p>THE CONTEMPORARY WORLD</p>
+                <small>10:30 AM - 12:00 AM</small>
+                <P>READING & CRITICAL THINKING SKILL</P>
+                <small>5:30 PM - 7:00 PM</small>
+            </div>
+
+            <div class="schedule-item">
+                <strong>Wednesday</strong>
+                <p>CHRISTIAN BELIEFS</p>
+                <small>9:00 AM - 10:30 AM</small>
+                <p>COMPUTER PROGRAMING</p>
+                <small>10:30 - 12:00</small>
+                <p>HUMAN COMPUTER INTERACTION</p>
+                <small>4:00 PM - 5:30 PM</small>
+                <p>DICRETE MATHEMATICS</p>
+                <small>5:30 PM - 7:00 PM</small>
+            </div>
+
+            <div class="schedule-item">
+                <strong>Thursday</strong>
+                <p>READINGS IN PHILIPPINE HISTORY</p>
+                <small>9:00 AM - 10:30 AM</small>
+                <p>THE CONTEMPORARY WORLD</p>
+                <small>10:30 AM - 12:00 AM</small>
+                <P>READING & CRITICAL THINKING SKILL</P>
+                <small>5:30 PM - 7:00 PM</small>
+            </div>
+
+            <div class="schedule-item">
+                <strong>Friday</strong>
+                <p>PATHFIT 2</p>
+                <small>8:00 AM - 10:30 AM</small>
+                <P>COMPUTER PROGRAMMING</P>
+                <small>10:30 AM - 12:00 AM</small>
+            </div>
+            <div class="schedule-item">
+                <strong>SUNDAY</strong>
+                <p>ROTC</p>
+                <small>7:00 am - 5:00 pm</small>
+            </div>
+
+            <a href="#schedule" class="button green-btn">
+                View Schedule
+            </a>
+        </div>
+
+    </section>
+
+    <!-- ANNOUNCEMENTS -->
+    <section class="panel" id="announcements">
+
+        <h3>📢 Announcements</h3>
+
+        <div class="announcement">
+            📢 Upcoming Prelim Examination
+        </div>
+
+        <div class="announcement">
+            📢 Laboratory Activity Submission
+        </div>
+
+        <div class="announcement">
+            📢 Class Schedule Update
+        </div>
+
+    </section>
+
+    <!-- TASK REMINDERS -->
+    <section class="panel">
+
+        <h3>📝 Academic Task Reminders</h3>
+
+        <div class="task">
+            <span>Programming II Activity</span>
+            <span class="pending">Pending</span>
+        </div>
+
+        <div class="task">
+            <span>Mathematics Assignment</span>
+            <span class="completed">Completed</span>
+        </div>
+
+        <div class="task">
+            <span>Reading Assignment</span>
+            <span class="pending">Pending</span>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <h4>Programming II | A.Y. 2026-2027</h4>
+    <p>Developed by Seth Jasper Abajar | BSIT 1A</p>
+</footer>
+
+</body>
+</html>

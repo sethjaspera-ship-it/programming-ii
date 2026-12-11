@@ -90,7 +90,7 @@ main {
     margin-top: 4px;
 }
 
-/* SUMMARY CARDS */
+
 .cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
